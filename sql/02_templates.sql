@@ -278,7 +278,6 @@ location = / {
     <ul>
         <li><a href="https://github.com/mkaski/pgrender.org">pgrender.org</a> &mdash; this page</li>
         <li><a href="https://example.pgrender.org">example.pgrender.org</a> &mdash; demo blog with user interactivity and dynamic content (HTMX)</li>
-        <li><a href="https://asiakasarviot.fi">asiakasarviot.fi</a> &mdash; (Finnish) Ecommerce review platform in production use</li>
     </ul>
 </section>
 ');
